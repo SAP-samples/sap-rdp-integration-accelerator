@@ -396,6 +396,8 @@ This document provides details on the fixes available in the **Fixes** folder. A
 
 	- **Delivery Replication**
   		- Changed the `ReferenceSDDocumentItem` field from numeric to string to support the API data structure.
+	- **Material Document Replication**
+  		- Resolve a performance issue introduced in V7.1.3 by the country determination logic for manual address handling enhancement.
 
 ---
 ### **Installation Instructions for fixes**
